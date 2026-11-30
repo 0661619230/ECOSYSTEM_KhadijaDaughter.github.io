@@ -12,6 +12,12 @@ projects approved for sharing.
 - **Color and shapes** — try a palette, pattern, or sketch.
 - **Things to learn** — collect questions and small discoveries.
 
+## Stories
+
+[`blog.html`](./blog.html) contains original, general-purpose creative writing
+prompts and individual story pages. It does not claim these activities are
+personal experiences or completed work.
+
 These are generated examples, not claims about personal interests or finished
 work. The site does not publish an age, school, precise location, or personal
 contact and social-media details. A parent reviews what is shared.
