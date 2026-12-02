@@ -1,5 +1,9 @@
 # Creative Corner
 
+<p align="center">
+  <img src="public/assets/readme-banner.png" width="100%" alt="Creative Corner: A family-supported creative notebook with example prompts for stories, art, and small discoveries." />
+</p>
+
 A family-supported creative notebook with example prompts for stories, art, and
 small discoveries. The page uses sample content that can be replaced with
 projects approved for sharing.
