@@ -84,11 +84,11 @@ SOFTWARE.
 
 ## 👤 Repository owner and ECO creator
 
-The GitHub owner of this repository is **KhadijaChahmoud**. ECO was initiated and developed by **simoouahbiGHALINOA**.
+The GitHub owner of this repository is **KhadijaDaughter**. ECO was initiated and developed by **simoouahbiGHALINOA**.
 
-- **Repository owner profile:** [KhadijaChahmoud](https://github.com/KhadijaChahmoud)
+- **Repository owner profile:** [KhadijaDaughter](https://github.com/KhadijaDaughter)
 - **ECO creator profile:** [simoouahbiGHALINOA](https://github.com/simoouahbiGHALINOA)
-- **This repository:** [KhadijaChahmoud.github.io](https://github.com/KhadijaChahmoud/KhadijaChahmoud.github.io)
+- **This repository:** [KhadijaDaughter.github.io](https://github.com/KhadijaDaughter/KhadijaDaughter.github.io)
 - **ECO website:** [www.0661619230.com](https://www.0661619230.com)
 
 These details identify the repository and ECO's origin. They do not claim ownership of GitHub, third-party services, or work independently created by other people.
