@@ -111,8 +111,9 @@ export default function ProtectedUsersPage() {
     }
   }
 
+  const protectedUsersUrl = new URL('/protectedUSERS_root_path_secure/', window.location.origin).toString();
   const loginUrl = API_BASE_URL
-    ? `${API_BASE_URL}/auth/github?frontend_origin=${encodeURIComponent(window.location.origin)}`
+    ? `${API_BASE_URL}/auth/github?return_to=${encodeURIComponent(protectedUsersUrl)}&frontend_origin=${encodeURIComponent(window.location.origin)}`
     : '';
 
   return (
