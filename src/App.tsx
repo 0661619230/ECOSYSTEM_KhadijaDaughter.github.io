@@ -1,3 +1,4 @@
+import SocialFollowWidget from './components/SocialFollowWidget';
 import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { ECO_STORAGE_KEYS, readEcoCookie, setEcoCookie, writeSessionPreference } from './clientStorage';
 import {
@@ -195,6 +196,7 @@ function HomePage() {
           </div>
           <p className="hero-subtitle">A cheerful place for story ideas, drawings, and little projects. The examples here can be personalized with creations that are okay to share.</p>
           <div className="hero-actions">
+            <SocialFollowWidget />
             <a className="primary-button logo-button" href="/about.html"><ThemeModeIcon /> About this page <ArrowUpRight size={16} /></a>
             <a className="secondary-button" href={PARENT_SITE_URL} target="_blank" rel="noreferrer"><House size={16} /> Family website</a>
             <a className="secondary-button" href="#listen" onClick={(event) => {
